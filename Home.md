@@ -18,3 +18,4 @@ We will be using an agile method in order to distribute and complete tasks in or
 
 
 # Iterations:
+[Pre-Iteration](https://github.com/ruby-rios1/Snacks-on-Racks-Project/wiki/Pre-Iteration)
