@@ -13,9 +13,3 @@ The website requires a redesign due to a variety of non-functioning UI/UX elemen
 
 ### How?
 We will be using an agile method in order to distribute and complete tasks in order to finish the project by the deadline.
-
-
-
-
-# Iterations:
-[Pre-Iteration](https://github.com/ruby-rios1/Snacks-on-Racks-Project/wiki/Pre-Iteration)
